@@ -1,0 +1,9 @@
+GenAge ID,symbol,name,entrez gene id,uniprot,why
+12,ERCC8,excision repair cross-complementation group 8,1161,ERCC8_HUMAN,human
+13,WRN,"Werner syndrome, RecQ helicase-like",7486,WRN_HUMAN,"human,mammal,cell"
+14,LMNA,lamin A/C,4000,LMNA_HUMAN,human
+123,FOXO3,forkhead box O3,2309,FOXO3_HUMAN,"model,human_link"
+138,APOE,apolipoprotein E,348,APOE_HUMAN,human_link
+230,ELN,elastin,2006,ELN_HUMAN,human_link
+262,CETP,"cholesteryl ester transfer protein, plasma",1071,CETP_HUMAN,human_link
+309,GDF11,growth differentiation factor 11,10220,A0A024RB20_HUMAN,"mammal,human_link"
